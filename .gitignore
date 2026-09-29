@@ -1,0 +1,19 @@
+# Rust build output. 1.6GB, and entirely regenerable.
+/target
+
+# Credentials. teach reads its keys from the *sibling* projects'
+# .env files at runtime (see run.sh); it must never hold a copy.
+.env
+*.env
+!run.sh
+
+# Test screenshots. These are real captures of the user's screen and have
+# contained real API keys in the terminal output they photographed.
+out/*.png
+
+# Editor and OS noise.
+*.swp
+.DS_Store
+
+# opencode session pointer, not project content.
+.session.md

@@ -1,0 +1,9 @@
+[package]
+name = "teach-capture"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+x11rb = { workspace = true }
+image = { workspace = true }

@@ -1,0 +1,14 @@
+[package]
+name = "teach-overlay"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+x11rb = { workspace = true }
+teach-capture = { path = "../teach-capture" }
+teach-core = { path = "../teach-core" }
+teach-model = { path = "../teach-model" }
+teach-input = { path = "../teach-input" }
+image = { workspace = true }
+serde_json = { workspace = true }
